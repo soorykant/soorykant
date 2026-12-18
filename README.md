@@ -12,9 +12,10 @@ Agentic AI engineer and data architect. I build multi-agent systems for clinics 
 - **Retrieval over messy clinical data.** Hybrid keyword + vector search on OpenSearch over physician notes, evaluated with RAGAS, used by 100+ clinicians across 14 practices.
 - **Data platforms that hold at 3am.** ETL and CDC from four EHR systems into a unified warehouse, 5M+ patient records, migrated across Azure, GCP and AWS.
 
-## Currently building
+## Recent public work
 
-A public clinical referral and prior-authorization copilot: LangGraph state graph with checkpointing and human-approval interrupts, a tiered MCP server, hybrid retrieval, and an eval suite that gates CI. Repo goes public in late November 2026.
+- **[incident-investigator](https://github.com/soorykant/incident-investigator)**: a multi-agent system that investigates simulated production incidents. Six agents share a typed blackboard and a task DAG, every claim cites evidence, and an eval runner with an LLM judge scores it against a single-agent baseline on 10 incidents with answer keys.
+- **[decision-graph](https://github.com/soorykant/decision-graph)**: turns 52 plain-English investment decisions into a queryable causal knowledge graph with an LLM, with a what-if engine for counterfactual questions.
 
 ## Stack
 
